@@ -11,6 +11,7 @@
 ## 概要
 
 FantalTools はオリジナル素材「ファンタル」を中心にした武器・防具・道具を追加する Fabric Mod です。
+
 Mod配布ページは[こちら](https://www.curseforge.com/minecraft/mc-mods/fantalmod)。
 
 ## 主な機能
