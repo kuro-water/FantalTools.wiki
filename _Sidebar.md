@@ -1,7 +1,18 @@
-# サイドバー
+Fantalmod v1.0.0
 
 - [ホーム](Home)
 - [アイテム一覧](Items-Index)
+- [ブロック一覧](Blocks-Index)
+- [スキル一覧](Skills)
+- [独自システム](Systems)
+- [設定ガイド](Configuration)
+- [コマンド一覧](Commands)
+- [更新履歴](Changelog)
+
+---
+
+- [アイテム一覧](Items-Index)
+
 <details>
 <summary>アイテムリスト</summary>
 <ul>
@@ -24,7 +35,11 @@
 <li><a href="Items-Armor#ファンタルのブーツ">ファンタルのブーツ</a></li>
 </ul>
 </details>
+
+---
+
 - [ブロック一覧](Blocks-Index)
+
 <details>
 <summary>ブロックリスト</summary>
 <ul>
@@ -34,8 +49,3 @@
 <li><a href="Blocks-Decorative#ファンタルブロック">ファンタルブロック</a></li>
 </ul>
 </details>
-- [スキル一覧](Skills)
-- [システム・メカニクス](Mechanics)
-- [設定ガイド](Configuration)
-- [コマンド一覧](Commands)
-- [更新履歴](Changelog)
