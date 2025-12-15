@@ -9,7 +9,7 @@ Fantalmod v1.0.0
 
 ---
 
-- [アイテム一覧](Items-Index)
+[アイテム一覧](Items-Index)
 
 <details>
 <summary>アイテムリスト</summary>
@@ -34,7 +34,7 @@ Fantalmod v1.0.0
 </ul>
 </details>
 
-- [ブロック一覧](Blocks-Index)
+[ブロック一覧](Blocks-Index)
 
 <details>
 <summary>ブロックリスト</summary>
