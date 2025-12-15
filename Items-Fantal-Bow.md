@@ -5,6 +5,6 @@
 - **耐久値**: 1500
 
 ## クラフトレシピ
-![ファンタルボウ](../images/recipes/fantal_bow.png)
+![ファンタルボウ](images/recipes/fantal_bow.png)
 
-[アイテム一覧に戻る](_Items-Index.md)
+[アイテム一覧に戻る](Items-Index.md)

@@ -5,6 +5,6 @@
 - **耐久値**: 1800
 
 ## クラフトレシピ
-![ファンタルアックス](../images/recipes/fantal_axe.png)
+![ファンタルアックス](images/recipes/fantal_axe.png)
 
-[アイテム一覧に戻る](_Items-Index.md)
+[アイテム一覧に戻る](Items-Index.md)
