@@ -7,4 +7,4 @@
 ## クラフトレシピ
 ![ファンタルボウ](images/recipes/fantal_bow.png)
 
-[アイテム一覧に戻る](Items-Index.md)
+[アイテム一覧に戻る](Items-Index)

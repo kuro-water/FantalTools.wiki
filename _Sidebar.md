@@ -1,8 +1,8 @@
 # サイドバー
 
-- [ホーム](Home.md)
-- [アイテム一覧](Items-Index.md)
-- [ブロック](Blocks-Index.md)
-- [設定ガイド](Configuration.md)
-- [コマンド一覧](Commands.md)
-- [更新履歴](Changelog.md)
+- [ホーム](Home)
+- [アイテム一覧](Items-Index)
+- [ブロック](Blocks-Index)
+- [設定ガイド](Configuration)
+- [コマンド一覧](Commands)
+- [更新履歴](Changelog)

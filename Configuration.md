@@ -7,4 +7,4 @@
 
 `config/fantaltools.json` を編集した後はゲームを再起動してください。
 
-[ホームに戻る](Home.md)
+[ホームに戻る](Home)

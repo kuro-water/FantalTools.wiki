@@ -7,4 +7,4 @@
 ## クラフトレシピ
 ![ファンタルアックス](images/recipes/fantal_axe.png)
 
-[アイテム一覧に戻る](Items-Index.md)
+[アイテム一覧に戻る](Items-Index)
