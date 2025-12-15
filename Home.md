@@ -1,5 +1,5 @@
 ## 概要
-FantalTools は異世界素材「ファンタル」を中心にした武器・防具・道具を追加する Fabric Mod です。
+FantalTools はオリジナル素材「ファンタル」を中心にした武器・防具・道具を追加する Fabric Mod です。
 
 ## はじめに
 - **対応バージョン**: Minecraft 1.19.4 Fabric
