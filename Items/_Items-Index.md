@@ -1,11 +1,10 @@
-# アイテム一覧 / Item Index
+# アイテム一覧
 
-- [ファンタルアックス / Fantal Axe](Fantal-Axe.md)
-- [ファンタルボウ / Fantal Bow](Fantal-Bow.md)
+- [ファンタルアックス](Fantal-Axe.md)
+- [ファンタルボウ](Fantal-Bow.md)
 - その他のアイテムは順次追記予定です。
 
-## レシピ画像 / Recipe Images
+## レシピ画像
 - すべて `images/recipes/` から参照してください。
 
-[ホームに戻る / Back to Home](../Home.md)
-
+[ホームに戻る](../Home.md)

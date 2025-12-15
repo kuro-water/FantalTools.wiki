@@ -1,7 +1,6 @@
-# 更新履歴 / Changelog
+# 更新履歴
 
 ## v0.1.0
-- 初期リリース / Initial release
+- 初期リリース
 
-[ホームに戻る / Back to Home](Home.md)
-
+[ホームに戻る](Home.md)

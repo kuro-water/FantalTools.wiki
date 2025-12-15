@@ -1,10 +1,8 @@
-# サイドバー / Sidebar
+# サイドバー
 
-- [ホーム / Home](Home.md)
-- [アイテム一覧 / Items](Items/_Items-Index.md)
-- [ブロック / Blocks](Blocks/README.md)
-- [設定ガイド / Configuration](Configuration.md)
-- [コマンド一覧 / Commands](Commands.md)
-- [FAQ / FAQ](FAQ.md)
-- [更新履歴 / Changelog](Changelog.md)
-
+- [ホーム](Home.md)
+- [アイテム一覧](Items/_Items-Index.md)
+- [ブロック](Blocks/README.md)
+- [設定ガイド](Configuration.md)
+- [コマンド一覧](Commands.md)
+- [更新履歴](Changelog.md)
