@@ -15,7 +15,7 @@
 - **クラフト**: ファンタルブロックやかけらからもクラフトできます。
 
 ![ブロックから](images/recipes/fantal_ingot_from_block.png)
-![ナゲットから](images/recipes/fantal_ingot_from_nugget.png)
+![かけらから](images/recipes/fantal_ingot_from_nugget.png)
 
 ## ファンタルの原石
 
