@@ -1,8 +1,6 @@
 Fantalmod v1.0.0
 
 - [ホーム](Home)
-- [アイテム一覧](Items-Index)
-- [ブロック一覧](Blocks-Index)
 - [スキル一覧](Skills)
 - [独自システム](Systems)
 - [設定ガイド](Configuration)
@@ -35,8 +33,6 @@ Fantalmod v1.0.0
 <li><a href="Items-Armor#ファンタルのブーツ">ファンタルのブーツ</a></li>
 </ul>
 </details>
-
----
 
 - [ブロック一覧](Blocks-Index)
 
