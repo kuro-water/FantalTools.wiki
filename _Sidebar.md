@@ -45,3 +45,7 @@ Fantalmod v1.0.0
 <li><a href="Blocks-Decorative#ファンタルブロック">ファンタルブロック</a></li>
 </ul>
 </details>
+
+---
+
+[How to modding（学園祭展示資料）](How-To-Modding)
